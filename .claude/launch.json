@@ -1,0 +1,28 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "gami-app",
+      "runtimeExecutable": ".venv/bin/python",
+      "runtimeArgs": [
+        "-m",
+        "gami.app"
+      ],
+      "port": 8700
+    },
+    {
+      "name": "gami-ui-sandbox",
+      "runtimeExecutable": "/usr/bin/env",
+      "runtimeArgs": [
+        "GAMI_DATA_DIR=/tmp/gami-ui",
+        "GAMI_NO_WORKER=1",
+        ".venv/bin/python",
+        "-m",
+        "gami.app",
+        "--port",
+        "8701"
+      ],
+      "port": 8701
+    }
+  ]
+}

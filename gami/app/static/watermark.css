@@ -1,0 +1,40 @@
+/* Logo watermark (watermark.js) */
+.wm-sum { display: flex; align-items: center; gap: 10px; }
+.wm-thumb, .wm-logo-box { display: grid; place-items: center; flex: none; border: 1px solid var(--border); border-radius: 8px; overflow: hidden;
+  color: var(--text-3); background: repeating-conic-gradient(var(--surface-3) 0 25%, var(--surface) 0 50%) 0 0 / 10px 10px; }
+.wm-thumb { width: 34px; height: 34px; }
+.wm-logo-box { width: 72px; height: 72px; border-radius: 12px; }
+.wm-thumb img, .wm-logo-box img { max-width: 88%; max-height: 88%; object-fit: contain; }
+
+.wm-body { display: grid; grid-template-columns: 270px 1fr; gap: 24px; align-items: start; }
+.wm-stage { display: flex; flex-direction: column; gap: 10px; }
+.wm-frame { position: relative; width: 270px; aspect-ratio: 9 / 16; border-radius: 14px; overflow: hidden; background: #202328; }
+.wm-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.wm-empty { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+  color: #9aa1ab; font-size: 13px; text-align: center; padding: 20px; }
+.wm-empty[hidden], .wm-guides[hidden], .wm-frame img[hidden] { display: none; }
+/* chỗ giao diện TikTok đè lên video (ước lượng trên khung 9:16) */
+.wm-guides { position: absolute; inset: 0; pointer-events: none; }
+.wm-guides i { position: absolute; background: rgba(254, 44, 85, .28); outline: 1px dashed rgba(255, 255, 255, .7); outline-offset: -1px; }
+.wm-guides .g-top { left: 0; right: 0; top: 0; height: 7%; }
+.wm-guides .g-side { right: 0; width: 16%; top: 38%; height: 46%; }
+.wm-guides .g-cap { left: 0; width: 80%; top: 79%; bottom: 0; }
+
+.wm-controls { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.wm-pos { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.wm-pos label { position: relative; display: flex; align-items: center; justify-content: center; height: 34px; border-radius: 9px; cursor: pointer;
+  border: 1px solid var(--border); background: var(--surface-2); color: var(--text-2); font-size: 13px; }
+.wm-pos label:hover { color: var(--text); }
+.wm-pos input { position: absolute; opacity: 0; pointer-events: none; }
+.wm-pos label:has(input:checked) { background: var(--brand-soft); border-color: var(--brand); color: var(--text); font-weight: 550; }
+.wm-pos label:has(input:focus-visible) { box-shadow: 0 0 0 3px var(--focus); }
+.wm-range { width: 100%; accent-color: var(--brand); }
+.wm-note { display: block; }
+p.wm-note { margin-top: 6px; }
+.wm-note > .icon { vertical-align: -3px; margin-right: 5px; }
+.wm-note .link { font-size: inherit; color: var(--brand); }
+
+@media (max-width: 680px) {
+  .wm-body { grid-template-columns: 1fr; }
+  .wm-stage { align-items: center; }
+}

@@ -1,0 +1,12 @@
+.venv/
+debug/
+samples/
+queue/*.state.json
+__pycache__/
+logs/
+*.db
+*.sqlite3
+.DS_Store
+._*
+data/
+tools/ocr

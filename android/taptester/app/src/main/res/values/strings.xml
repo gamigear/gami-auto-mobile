@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tap Tester</string>
+    <string name="touch_test">Test cảm ứng</string>
+    <string name="service_desc">Tap Tester dùng quyền này để tự chạm vào các điểm bạn đặt trên màn hình (kể cả trong app khác) với số điểm và tốc độ bạn chọn. Dịch vụ không đọc nội dung màn hình.</string>
+    <color name="icon_bg">#2563EB</color>
+</resources>

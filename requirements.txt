@@ -1,0 +1,6 @@
+uiautomator2>=3.7
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+google-auth>=2.30          # Google Drive bằng tài khoản dịch vụ (tuỳ chọn, xem README)
+pillow>=10                 # logo watermark (gami/watermark.py)

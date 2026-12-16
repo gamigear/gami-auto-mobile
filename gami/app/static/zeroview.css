@@ -1,0 +1,9 @@
+/* Video 0 lượt xem (zeroview.js) */
+.zv-list { display: flex; flex-direction: column; gap: 8px; max-height: 52vh; overflow: auto; }
+.zv-item { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 12px; }
+.zv-item img { width: 220px; max-height: 96px; object-fit: contain; object-position: left center; border-radius: 8px; background: var(--surface-2); flex: none; }
+.zv-noimg { width: 64px; height: 64px; display: grid; place-items: center; border-radius: 8px; background: var(--surface-2); flex: none; }
+.zv-item .grow { display: flex; flex-direction: column; gap: 3px; }
+.zv-cap { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.zv-err { color: var(--s-failed); }
+.modal-foot .spacer { flex: 1; }

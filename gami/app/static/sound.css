@@ -1,0 +1,33 @@
+/* Nhạc thay âm gốc (sound.js): ô "Âm thanh", bảng chọn nhạc, nhạc mặc định trên thẻ tài khoản */
+.snd-field label .icon.sm, .acc-card label .icon.sm { vertical-align: -2px; margin-right: 4px; }
+.snd-sum { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.snd-sum .grow { min-width: 0; }
+.snd-warn { color: var(--s-unverified); }
+.field .hint.snd-warn { display: flex; gap: 6px; align-items: flex-start; color: var(--s-unverified); }
+.field .hint.snd-warn .icon { flex: none; margin-top: 1px; }
+
+.snd-panel { display: flex; flex-direction: column; gap: 12px; }
+.snd-body { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.snd-note { margin: 0; line-height: 1.5; }
+.snd-src { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.snd-src .grow { flex: 1 1 240px; min-width: 0; line-height: 1.45; }
+.snd-tabs { gap: 10px; flex-wrap: wrap; align-items: center; }
+.snd-tabs .grow { flex: 1 1 180px; min-width: 0; }
+
+.snd-list { display: flex; flex-direction: column; gap: 4px; max-height: 300px; overflow: auto; border: 1px solid var(--border); border-radius: 10px; padding: 4px; }
+.snd-row { display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 8px; cursor: pointer; min-width: 0; border: 1px solid transparent; }
+.snd-row:hover { background: var(--surface-2); }
+.snd-row input { position: absolute; opacity: 0; pointer-events: none; }
+.snd-row .grow { display: flex; flex-direction: column; min-width: 0; }
+.snd-row.on, .snd-row:has(input:checked) { border-color: var(--brand, var(--info)); background: color-mix(in srgb, var(--brand, var(--info)) 7%, transparent); }
+.snd-row:has(input:focus-visible) { outline: 2px solid var(--brand, var(--info)); outline-offset: 1px; }
+.snd-ic { width: 30px; height: 30px; flex: none; border-radius: 8px; display: grid; place-items: center; background: var(--surface-2); color: var(--text-2); }
+.snd-row.on .snd-ic { background: var(--s-scheduled-bg); color: var(--s-scheduled); }
+.snd-empty { padding: 18px 12px; text-align: center; }
+.snd-range { width: 100%; accent-color: var(--brand, var(--info)); }
+.snd-panel .field label { display: flex; align-items: center; gap: 6px; }
+
+/* hộp có bảng nhạc (chọn nhạc, Sửa nhanh) cao hơn màn hình: thân hộp tự cuộn, nút dưới luôn thấy */
+.modal:has(.snd-panel) { max-height: calc(100dvh - 24px); display: flex; flex-direction: column; }
+.modal:has(.snd-panel) > .modal-body { overflow: auto; min-height: 0; flex: 1 1 auto; }
+#b-sound .snd-list { max-height: 200px; }

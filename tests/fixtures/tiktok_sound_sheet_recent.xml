@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?><hierarchy rotation="1"><node text="" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[0,0][2208,1768]">
+    <node text="" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" bounds="[0,0][2208,1768]">
+      <node text="" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[0,0][2208,1768]">
+        <node text="" resource-id="com.ss.android.ugc.trill:id/a47" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[0,0][2208,1768]">
+          <node text="" resource-id="android:id/content" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[0,0][2208,1768]">
+            <node text="" resource-id="com.ss.android.ugc.trill:id/f3_" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[0,0][2208,1768]">
+              <node text="" resource-id="com.ss.android.ugc.trill:id/f__" class="android.view.ViewGroup" package="com.ss.android.ugc.trill" bounds="[0,54][2208,1660]">
+                <node text="" resource-id="com.ss.android.ugc.trill:id/zw0" class="android.view.View" package="com.ss.android.ugc.trill" clickable="true" bounds="[0,54][2208,1660]"/>
+                <node text="" resource-id="com.ss.android.ugc.trill:id/g4_" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" content-desc="Trang tính dưới cùng" bounds="[0,776][2208,1660]">
+                  <node text="" resource-id="com.ss.android.ugc.trill:id/ttf" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[0,776][2208,1660]">
+                    <node text="" resource-id="com.ss.android.ugc.trill:id/waz" class="android.widget.RelativeLayout" package="com.ss.android.ugc.trill" bounds="[0,776][2208,1660]">
+                      <node text="" resource-id="com.ss.android.ugc.trill:id/wb2" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[0,776][2208,1660]">
+                        <node text="" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" bounds="[0,776][2208,1660]">
+                          <node text="" resource-id="com.ss.android.ugc.trill:id/poi" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" bounds="[0,776][2208,1660]">
+                            <node text="" resource-id="com.ss.android.ugc.trill:id/ppb" class="android.widget.RelativeLayout" package="com.ss.android.ugc.trill" bounds="[0,808][2208,907]">
+                              <node text="" resource-id="com.ss.android.ugc.trill:id/y_b" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[9,808][2127,907]">
+                                <node text="" resource-id="com.ss.android.ugc.trill:id/yaa" class="android.widget.HorizontalScrollView" package="com.ss.android.ugc.trill" bounds="[9,808][660,907]">
+                                  <node text="" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" bounds="[9,808][660,907]">
+                                    <node text="" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" clickable="true" bounds="[9,808][124,907]">
+                                      <node text="" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[36,808][97,907]">
+                                        <node text="" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" bounds="[36,836][97,879]">
+                                          <node text="" resource-id="com.ss.android.ugc.trill:id/n5p" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[36,836][97,879]">
+                                            <node text="Hot" resource-id="com.ss.android.ugc.trill:id/y_7" class="android.widget.TextView" package="com.ss.android.ugc.trill" bounds="[36,836][97,879]"/>
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
+                                    <node text="" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" clickable="true" bounds="[124,808][264,907]">
+                                      <node text="" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[151,808][237,907]">
+                                        <node text="" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" bounds="[151,836][237,879]">
+                                          <node text="" resource-id="com.ss.android.ugc.trill:id/n5p" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[151,836][237,879]">
+                                            <node text="Gợi ý" resource-id="com.ss.android.ugc.trill:id/y_7" class="android.widget.TextView" package="com.ss.android.ugc.trill" bounds="[151,836][237,879]"/>
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
+                                    <node text="" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" clickable="true" bounds="[264,808][472,907]">
+                                      <node text="" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[291,808][445,907]">
+                                        <node text="" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" bounds="[291,836][445,879]">
+                                          <node text="" resource-id="com.ss.android.ugc.trill:id/n5p" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[291,836][445,879]">
+                                            <node text="Yêu thích" resource-id="com.ss.android.ugc.trill:id/y_7" class="android.widget.TextView" package="com.ss.android.ugc.trill" bounds="[291,836][445,879]"/>
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
+                                    <node text="" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" clickable="true" selected="true" bounds="[472,808][660,907]">
+                                      <node text="" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" selected="true" bounds="[499,808][633,907]">
+                                        <node text="" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" selected="true" bounds="[499,836][633,879]">
+                                          <node text="" resource-id="com.ss.android.ugc.trill:id/n5p" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" selected="true" bounds="[499,836][633,879]">
+                                            <node text="Gần đây" resource-id="com.ss.android.ugc.trill:id/y_7" class="android.widget.TextView" package="com.ss.android.ugc.trill" selected="true" bounds="[499,836][633,879]"/>
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                              <node text="" resource-id="com.ss.android.ugc.trill:id/c7w" class="android.widget.RelativeLayout" package="com.ss.android.ugc.trill" bounds="[2091,808][2208,907]">
+                                <node text="" resource-id="com.ss.android.ugc.trill:id/c7x" class="android.view.View" package="com.ss.android.ugc.trill" bounds="[2091,808][2127,907]"/>
+                                <node text="" resource-id="com.ss.android.ugc.trill:id/c6x" class="android.widget.ImageView" package="com.ss.android.ugc.trill" content-desc="Tìm kiếm" clickable="true" bounds="[2127,830][2181,884]"/>
+                              </node>
+                            </node>
+                            <node text="" class="android.view.View" package="com.ss.android.ugc.trill" bounds="[0,907][2208,908]"/>
+                            <node text="" resource-id="com.ss.android.ugc.trill:id/viewpager_container" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[0,908][2208,1520]">
+                              <node text="" resource-id="com.ss.android.ugc.trill:id/uul" class="androidx.viewpager.widget.ViewPager" package="com.ss.android.ugc.trill" bounds="[0,908][2208,1520]">
+                                <node text="" resource-id="com.ss.android.ugc.trill:id/view_group_recent" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[0,908][2208,1520]">
+                                  <node text="" resource-id="com.ss.android.ugc.trill:id/v57" class="androidx.recyclerview.widget.RecyclerView" package="com.ss.android.ugc.trill" bounds="[0,908][2208,1520]">
+                                    <node text="" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" clickable="true" bounds="[0,922][2208,1057]">
+                                      <node text="" resource-id="com.ss.android.ugc.trill:id/vertical_item_music_new_rl" class="android.widget.RelativeLayout" package="com.ss.android.ugc.trill" bounds="[0,922][2208,1057]">
+                                        <node text="" resource-id="com.ss.android.ugc.trill:id/lq7" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[36,936][145,1043]">
+                                          <node text="" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" bounds="[36,936][145,1043]">
+                                            <node text="" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[36,936][145,1043]">
+                                              <node text="" class="android.view.View" package="com.ss.android.ugc.trill" bounds="[36,936][145,1043]"/>
+                                              <node text="" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[41,941][140,1040]">
+                                                <node text="" class="android.widget.RelativeLayout" package="com.ss.android.ugc.trill" bounds="[41,941][140,1040]">
+                                                  <node text="" resource-id="com.ss.android.ugc.trill:id/l5z" class="android.widget.ImageView" package="com.ss.android.ugc.trill" bounds="[41,941][140,1040]"/>
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                        </node>
+                                        <node text="" resource-id="com.ss.android.ugc.trill:id/zeb" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" bounds="[172,948][782,993]">
+                                          <node text="" resource-id="com.ss.android.ugc.trill:id/iou" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[172,948][208,984]">
+                                            <node text="" resource-id="com.ss.android.ugc.trill:id/oj1" class="android.widget.ImageView" package="com.ss.android.ugc.trill" bounds="[172,948][208,984]"/>
+                                          </node>
+                                          <node text="Một Ngày Thật Fresh" resource-id="com.ss.android.ugc.trill:id/title" class="android.widget.TextView" package="com.ss.android.ugc.trill" bounds="[217,948][584,993]"/>
+                                        </node>
+                                        <node text="" resource-id="com.ss.android.ugc.trill:id/vpv" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" bounds="[172,998][695,1032]">
+                                          <node text="Lan Ngọc Diệp · ‎Bài đăng của 401" resource-id="com.ss.android.ugc.trill:id/tv_author" class="android.widget.TextView" package="com.ss.android.ugc.trill" bounds="[172,998][616,1032]"/>
+                                          <node text=" · 2:19" resource-id="com.ss.android.ugc.trill:id/tv_music_duration_and_post" class="android.widget.TextView" package="com.ss.android.ugc.trill" bounds="[616,998][695,1032]"/>
+                                        </node>
+                                        <node text="" resource-id="com.ss.android.ugc.trill:id/fsy" class="android.widget.ImageView" package="com.ss.android.ugc.trill" content-desc="Cắt" clickable="true" bounds="[1992,945][2091,1043]"/>
+                                        <node text="" resource-id="com.ss.android.ugc.trill:id/efr" class="android.widget.ImageView" package="com.ss.android.ugc.trill" content-desc="Thêm vào mục Yêu thích" clickable="true" bounds="[2091,945][2190,1043]"/>
+                                      </node>
+                                    </node>
+                                    <node text="" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" clickable="true" bounds="[0,1057][2208,1192]">
+                                      <node text="" resource-id="com.ss.android.ugc.trill:id/vertical_item_music_new_rl" class="android.widget.RelativeLayout" package="com.ss.android.ugc.trill" bounds="[0,1057][2208,1192]">
+                                        <node text="" resource-id="com.ss.android.ugc.trill:id/lq7" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[36,1071][145,1178]">
+                                          <node text="" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" bounds="[36,1071][145,1178]">
+                                            <node text="" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[36,1071][145,1178]">
+                                              <node text="" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[41,1076][140,1175]">
+                                                <node text="" class="android.widget.RelativeLayout" package="com.ss.android.ugc.trill" bounds="[41,1076][140,1175]">
+                                                  <node text="" resource-id="com.ss.android.ugc.trill:id/l5z" class="android.widget.ImageView" package="com.ss.android.ugc.trill" bounds="[41,1076][140,1175]"/>
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                        </node>
+                                        <node text="" resource-id="com.ss.android.ugc.trill:id/zeb" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" bounds="[172,1083][648,1128]">
+                                          <node text=".. .. .. ố .. ? - âm thanh gốc" resource-id="com.ss.android.ugc.trill:id/title" class="android.widget.TextView" package="com.ss.android.ugc.trill" bounds="[172,1083][612,1128]"/>
+                                        </node>
+                                        <node text="" resource-id="com.ss.android.ugc.trill:id/vpv" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" bounds="[172,1133][675,1167]">
+                                          <node text=".. .. .. ố .. ? · ‎Bài đăng của 212.0K" resource-id="com.ss.android.ugc.trill:id/tv_author" class="android.widget.TextView" package="com.ss.android.ugc.trill" bounds="[172,1133][590,1167]"/>
+                                          <node text=" · 0:20" resource-id="com.ss.android.ugc.trill:id/tv_music_duration_and_post" class="android.widget.TextView" package="com.ss.android.ugc.trill" bounds="[590,1133][675,1167]"/>
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                            <node text="" resource-id="com.ss.android.ugc.trill:id/v_bottom_bar_v2" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" bounds="[0,1520][2208,1660]">
+                              <node text="" resource-id="com.ss.android.ugc.trill:id/cj_" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[0,1520][2208,1660]">
+                                <node text="" resource-id="com.ss.android.ugc.trill:id/mj1" class="android.widget.ImageView" package="com.ss.android.ugc.trill" bounds="[0,1520][2208,1660]"/>
+                                <node text="" class="android.widget.LinearLayout" package="com.ss.android.ugc.trill" bounds="[0,1520][2208,1660]">
+                                  <node text="" resource-id="com.ss.android.ugc.trill:id/o89" class="android.widget.RelativeLayout" package="com.ss.android.ugc.trill" bounds="[0,1520][736,1660]">
+                                    <node text="" resource-id="com.ss.android.ugc.trill:id/qmj" class="android.view.View" package="com.ss.android.ugc.trill" clickable="true" bounds="[244,1520][492,1660]"/>
+                                    <node text="" resource-id="com.ss.android.ugc.trill:id/kfd" class="android.widget.ImageView" package="com.ss.android.ugc.trill" content-desc="Micrô" bounds="[341,1534][395,1588]"/>
+                                    <node text="Gốc" class="android.widget.TextView" package="com.ss.android.ugc.trill" bounds="[340,1599][396,1633]"/>
+                                  </node>
+                                  <node text="" resource-id="com.ss.android.ugc.trill:id/o__" class="android.widget.RelativeLayout" package="com.ss.android.ugc.trill" bounds="[736,1520][1472,1660]">
+                                    <node text="" resource-id="com.ss.android.ugc.trill:id/x1o" class="android.view.View" package="com.ss.android.ugc.trill" clickable="true" bounds="[980,1520][1228,1660]"/>
+                                    <node text="" resource-id="com.ss.android.ugc.trill:id/kg3" class="android.widget.ImageView" package="com.ss.android.ugc.trill" content-desc="Nhạc" bounds="[1077,1534][1131,1588]"/>
+                                    <node text="Âm thanh" class="android.widget.TextView" package="com.ss.android.ugc.trill" bounds="[1039,1599][1169,1633]"/>
+                                  </node>
+                                  <node text="" resource-id="com.ss.android.ugc.trill:id/ob0" class="android.widget.RelativeLayout" package="com.ss.android.ugc.trill" bounds="[1472,1520][2208,1660]">
+                                    <node text="" resource-id="com.ss.android.ugc.trill:id/volume_click_view" class="android.view.View" package="com.ss.android.ugc.trill" clickable="true" bounds="[1716,1520][1964,1660]"/>
+                                    <node text="" resource-id="com.ss.android.ugc.trill:id/kgj" class="android.widget.ImageView" package="com.ss.android.ugc.trill" bounds="[1813,1534][1867,1588]"/>
+                                    <node text="Âm lượng" class="android.widget.TextView" package="com.ss.android.ugc.trill" bounds="[1775,1599][1905,1633]"/>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node text="" resource-id="com.ss.android.ugc.trill:id/wb8" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[0,776][2208,812]">
+                        <node text="" class="android.widget.FrameLayout" package="com.ss.android.ugc.trill" bounds="[0,776][2208,812]">
+                          <node text="" resource-id="com.ss.android.ugc.trill:id/wb9" class="android.widget.ImageView" package="com.ss.android.ugc.trill" bounds="[1050,789][1158,798]"/>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  </hierarchy>

@@ -1,0 +1,23 @@
+/* ---------------- Proxy ---------------- */
+.px-add .textarea { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; min-height: 110px; }
+.px-list-card { margin-top: 18px; }
+.px-list-card > .empty { padding: 36px 24px; }
+.px-list { padding: 6px 10px 10px; display: flex; flex-direction: column; }
+.px-row { display: flex; gap: 12px; align-items: flex-start; padding: 12px 10px; }
+.px-row + .px-row { border-top: 1px solid var(--border); }
+.px-row > .dot { margin-top: 9px; }
+.px-row .px-label { font-weight: 550; color: var(--text); font-size: 14px; }
+.px-row .small { margin-top: 2px; }
+.px-acts { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; justify-content: flex-end; flex: none; }
+.px-err { color: var(--s-failed); }
+
+.dev-proxy { border-top: 1px solid var(--border); padding: 12px 20px; display: flex; flex-direction: column; gap: 7px; }
+.dev-proxy > .row > .icon { color: var(--text-3); }
+.dev-proxy .select { min-width: 0; }
+.dev-proxy-st { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; padding-left: 26px; }
+.dev-proxy-st .icon { width: 14px; height: 14px; vertical-align: -2px; margin-right: 4px; }
+
+@media (max-width: 960px) {
+  .px-row { flex-wrap: wrap; }
+  .px-acts { width: 100%; justify-content: flex-start; padding-left: 20px; }
+}
